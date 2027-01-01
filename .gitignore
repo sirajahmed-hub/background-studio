@@ -1,0 +1,32 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+backend/.env
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# downloaded AI models
+backend/models/
+backend/backend*.log*
+
+# desktop app build (packaging/build_exe.ps1)
+packaging/build/
+packaging/dist/
+packaging/models/
+packaging/icon.ico
+
+# Not part of this app (separate project with a browser profile and contact data)
+maps-outreach/
+
+# Local tool settings
+.claude/

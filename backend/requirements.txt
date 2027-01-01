@@ -1,0 +1,11 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+httpx>=0.27
+python-dotenv>=1.0
+pillow>=10.0
+numpy>=1.26
+# AI background removal (ONNX models, CPU). For an NVIDIA GPU use rembg[gpu] instead.
+rembg[cpu]>=2.0.60
+# Free cloud AI (Hugging Face Spaces) for face -> full body and AI backgrounds.
+gradio_client>=1.3
